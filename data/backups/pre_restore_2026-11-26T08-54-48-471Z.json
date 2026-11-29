@@ -1,0 +1,752 @@
+{
+  "app": "Tera Pro",
+  "schemaVersion": 1,
+  "createdAt": "2026-11-26T08:54:48.471Z",
+  "checksum": "f9f0127f7628461d71aba2fa219eb8ef70850acdfeb75a57588681bc7539cf3e",
+  "tables": {
+    "settings": [
+      {
+        "key": "business_name",
+        "value": "شبكة تيرا برو للإنترنت",
+        "updated_at": "2026-11-26 08:54:48"
+      },
+      {
+        "key": "business_phone",
+        "value": "",
+        "updated_at": "2026-11-26 08:54:48"
+      },
+      {
+        "key": "business_address",
+        "value": "",
+        "updated_at": "2026-11-26 08:54:48"
+      },
+      {
+        "key": "currency",
+        "value": "YER",
+        "updated_at": "2026-11-26 08:54:48"
+      },
+      {
+        "key": "currency_symbol",
+        "value": "ر.ي",
+        "updated_at": "2026-11-26 08:54:48"
+      },
+      {
+        "key": "allow_capacity_deficit",
+        "value": "0",
+        "updated_at": "2026-11-26 08:54:48"
+      },
+      {
+        "key": "low_capacity_threshold",
+        "value": "100",
+        "updated_at": "2026-11-26 08:54:48"
+      },
+      {
+        "key": "low_cards_threshold",
+        "value": "20",
+        "updated_at": "2026-11-26 08:54:48"
+      },
+      {
+        "key": "overdue_days_threshold",
+        "value": "30",
+        "updated_at": "2026-11-26 08:54:48"
+      },
+      {
+        "key": "invoice_footer",
+        "value": "شكراً لتعاملكم معنا — Tera Pro",
+        "updated_at": "2026-11-26 08:54:48"
+      },
+      {
+        "key": "activation_machine_id",
+        "value": "TP-6CBC7C22",
+        "updated_at": "2026-11-26 08:54:48"
+      },
+      {
+        "key": "activation_status",
+        "value": "TRIAL",
+        "updated_at": "2026-11-26 08:54:48"
+      },
+      {
+        "key": "activation_edition",
+        "value": "PRO",
+        "updated_at": "2026-11-26 08:54:48"
+      },
+      {
+        "key": "activation_code",
+        "value": "",
+        "updated_at": "2026-11-26 08:54:48"
+      }
+    ],
+    "accounts": [
+      {
+        "id": 1,
+        "code": "1000",
+        "name": "الأصول",
+        "type": "ASSET",
+        "normal_side": "DEBIT",
+        "parent_id": null,
+        "is_system": 1,
+        "opening_balance": 0,
+        "is_active": 1,
+        "created_at": "2026-11-26 08:54:48"
+      },
+      {
+        "id": 2,
+        "code": "1100",
+        "name": "الأصول المتداولة",
+        "type": "ASSET",
+        "normal_side": "DEBIT",
+        "parent_id": 1,
+        "is_system": 1,
+        "opening_balance": 0,
+        "is_active": 1,
+        "created_at": "2026-11-26 08:54:48"
+      },
+      {
+        "id": 3,
+        "code": "1110",
+        "name": "النقدية والصناديق",
+        "type": "ASSET",
+        "normal_side": "DEBIT",
+        "parent_id": 2,
+        "is_system": 1,
+        "opening_balance": 0,
+        "is_active": 1,
+        "created_at": "2026-11-26 08:54:48"
+      },
+      {
+        "id": 4,
+        "code": "1111",
+        "name": "الصندوق الرئيسي",
+        "type": "ASSET",
+        "normal_side": "DEBIT",
+        "parent_id": 3,
+        "is_system": 1,
+        "opening_balance": 0,
+        "is_active": 1,
+        "created_at": "2026-11-26 08:54:48"
+      },
+      {
+        "id": 5,
+        "code": "1120",
+        "name": "ذمم العملاء",
+        "type": "ASSET",
+        "normal_side": "DEBIT",
+        "parent_id": 2,
+        "is_system": 1,
+        "opening_balance": 0,
+        "is_active": 1,
+        "created_at": "2026-11-26 08:54:48"
+      },
+      {
+        "id": 6,
+        "code": "1130",
+        "name": "مخزون السعة الرقمية",
+        "type": "ASSET",
+        "normal_side": "DEBIT",
+        "parent_id": 2,
+        "is_system": 1,
+        "opening_balance": 0,
+        "is_active": 1,
+        "created_at": "2026-11-26 08:54:48"
+      },
+      {
+        "id": 7,
+        "code": "1140",
+        "name": "مخزون الكروت المطبوعة",
+        "type": "ASSET",
+        "normal_side": "DEBIT",
+        "parent_id": 2,
+        "is_system": 1,
+        "opening_balance": 0,
+        "is_active": 1,
+        "created_at": "2026-11-26 08:54:48"
+      },
+      {
+        "id": 8,
+        "code": "1200",
+        "name": "الأصول الثابتة",
+        "type": "ASSET",
+        "normal_side": "DEBIT",
+        "parent_id": 1,
+        "is_system": 1,
+        "opening_balance": 0,
+        "is_active": 1,
+        "created_at": "2026-11-26 08:54:48"
+      },
+      {
+        "id": 9,
+        "code": "1210",
+        "name": "أجهزة ومعدات الشبكة",
+        "type": "ASSET",
+        "normal_side": "DEBIT",
+        "parent_id": 8,
+        "is_system": 1,
+        "opening_balance": 0,
+        "is_active": 1,
+        "created_at": "2026-11-26 08:54:48"
+      },
+      {
+        "id": 10,
+        "code": "1220",
+        "name": "أبراج وهوائيات وطاقة شمسية",
+        "type": "ASSET",
+        "normal_side": "DEBIT",
+        "parent_id": 8,
+        "is_system": 1,
+        "opening_balance": 0,
+        "is_active": 1,
+        "created_at": "2026-11-26 08:54:48"
+      },
+      {
+        "id": 11,
+        "code": "1230",
+        "name": "أجهزة حاسوب ومكاتب",
+        "type": "ASSET",
+        "normal_side": "DEBIT",
+        "parent_id": 8,
+        "is_system": 1,
+        "opening_balance": 0,
+        "is_active": 1,
+        "created_at": "2026-11-26 08:54:48"
+      },
+      {
+        "id": 12,
+        "code": "1290",
+        "name": "مجمع إهلاك الأصول الثابتة",
+        "type": "ASSET",
+        "normal_side": "CREDIT",
+        "parent_id": 8,
+        "is_system": 1,
+        "opening_balance": 0,
+        "is_active": 1,
+        "created_at": "2026-11-26 08:54:48"
+      },
+      {
+        "id": 13,
+        "code": "2000",
+        "name": "الخصوم",
+        "type": "LIABILITY",
+        "normal_side": "CREDIT",
+        "parent_id": null,
+        "is_system": 1,
+        "opening_balance": 0,
+        "is_active": 1,
+        "created_at": "2026-11-26 08:54:48"
+      },
+      {
+        "id": 14,
+        "code": "2100",
+        "name": "ذمم الموردين",
+        "type": "LIABILITY",
+        "normal_side": "CREDIT",
+        "parent_id": 13,
+        "is_system": 1,
+        "opening_balance": 0,
+        "is_active": 1,
+        "created_at": "2026-11-26 08:54:48"
+      },
+      {
+        "id": 15,
+        "code": "2200",
+        "name": "التزامات عجز السعة الرقمية",
+        "type": "LIABILITY",
+        "normal_side": "CREDIT",
+        "parent_id": 13,
+        "is_system": 1,
+        "opening_balance": 0,
+        "is_active": 1,
+        "created_at": "2026-11-26 08:54:48"
+      },
+      {
+        "id": 16,
+        "code": "2300",
+        "name": "مصروفات مستحقة",
+        "type": "LIABILITY",
+        "normal_side": "CREDIT",
+        "parent_id": 13,
+        "is_system": 1,
+        "opening_balance": 0,
+        "is_active": 1,
+        "created_at": "2026-11-26 08:54:48"
+      },
+      {
+        "id": 17,
+        "code": "3000",
+        "name": "حقوق الملكية",
+        "type": "EQUITY",
+        "normal_side": "CREDIT",
+        "parent_id": null,
+        "is_system": 1,
+        "opening_balance": 0,
+        "is_active": 1,
+        "created_at": "2026-11-26 08:54:48"
+      },
+      {
+        "id": 18,
+        "code": "3100",
+        "name": "رأس المال",
+        "type": "EQUITY",
+        "normal_side": "CREDIT",
+        "parent_id": 17,
+        "is_system": 1,
+        "opening_balance": 0,
+        "is_active": 1,
+        "created_at": "2026-11-26 08:54:48"
+      },
+      {
+        "id": 19,
+        "code": "3200",
+        "name": "الأرباح المحتجزة",
+        "type": "EQUITY",
+        "normal_side": "CREDIT",
+        "parent_id": 17,
+        "is_system": 1,
+        "opening_balance": 0,
+        "is_active": 1,
+        "created_at": "2026-11-26 08:54:48"
+      },
+      {
+        "id": 20,
+        "code": "3300",
+        "name": "حساب الأرصدة الافتتاحية",
+        "type": "EQUITY",
+        "normal_side": "CREDIT",
+        "parent_id": 17,
+        "is_system": 1,
+        "opening_balance": 0,
+        "is_active": 1,
+        "created_at": "2026-11-26 08:54:48"
+      },
+      {
+        "id": 21,
+        "code": "4000",
+        "name": "الإيرادات",
+        "type": "REVENUE",
+        "normal_side": "CREDIT",
+        "parent_id": null,
+        "is_system": 1,
+        "opening_balance": 0,
+        "is_active": 1,
+        "created_at": "2026-11-26 08:54:48"
+      },
+      {
+        "id": 22,
+        "code": "4100",
+        "name": "إيرادات مبيعات السعة والبطاقات",
+        "type": "REVENUE",
+        "normal_side": "CREDIT",
+        "parent_id": 21,
+        "is_system": 1,
+        "opening_balance": 0,
+        "is_active": 1,
+        "created_at": "2026-11-26 08:54:48"
+      },
+      {
+        "id": 23,
+        "code": "4200",
+        "name": "مردودات ومسموحات المبيعات",
+        "type": "REVENUE",
+        "normal_side": "DEBIT",
+        "parent_id": 21,
+        "is_system": 1,
+        "opening_balance": 0,
+        "is_active": 1,
+        "created_at": "2026-11-26 08:54:48"
+      },
+      {
+        "id": 24,
+        "code": "4300",
+        "name": "خصم مسموح به",
+        "type": "REVENUE",
+        "normal_side": "DEBIT",
+        "parent_id": 21,
+        "is_system": 1,
+        "opening_balance": 0,
+        "is_active": 1,
+        "created_at": "2026-11-26 08:54:48"
+      },
+      {
+        "id": 25,
+        "code": "4900",
+        "name": "إيرادات تشغيلية أخرى",
+        "type": "REVENUE",
+        "normal_side": "CREDIT",
+        "parent_id": 21,
+        "is_system": 1,
+        "opening_balance": 0,
+        "is_active": 1,
+        "created_at": "2026-11-26 08:54:48"
+      },
+      {
+        "id": 26,
+        "code": "5000",
+        "name": "التكاليف والمصروفات",
+        "type": "EXPENSE",
+        "normal_side": "DEBIT",
+        "parent_id": null,
+        "is_system": 1,
+        "opening_balance": 0,
+        "is_active": 1,
+        "created_at": "2026-11-26 08:54:48"
+      },
+      {
+        "id": 27,
+        "code": "5100",
+        "name": "تكلفة السعة الرقمية المباعة",
+        "type": "EXPENSE",
+        "normal_side": "DEBIT",
+        "parent_id": 26,
+        "is_system": 1,
+        "opening_balance": 0,
+        "is_active": 1,
+        "created_at": "2026-11-26 08:54:48"
+      },
+      {
+        "id": 28,
+        "code": "5110",
+        "name": "تكلفة الكروت المطبوعة المباعة",
+        "type": "EXPENSE",
+        "normal_side": "DEBIT",
+        "parent_id": 26,
+        "is_system": 1,
+        "opening_balance": 0,
+        "is_active": 1,
+        "created_at": "2026-11-26 08:54:48"
+      },
+      {
+        "id": 29,
+        "code": "5200",
+        "name": "المصروفات التشغيلية",
+        "type": "EXPENSE",
+        "normal_side": "DEBIT",
+        "parent_id": 26,
+        "is_system": 1,
+        "opening_balance": 0,
+        "is_active": 1,
+        "created_at": "2026-11-26 08:54:48"
+      },
+      {
+        "id": 30,
+        "code": "5210",
+        "name": "مصروف كهرباء وطاقة",
+        "type": "EXPENSE",
+        "normal_side": "DEBIT",
+        "parent_id": 29,
+        "is_system": 1,
+        "opening_balance": 0,
+        "is_active": 1,
+        "created_at": "2026-11-26 08:54:48"
+      },
+      {
+        "id": 31,
+        "code": "5220",
+        "name": "مصروف إيجار",
+        "type": "EXPENSE",
+        "normal_side": "DEBIT",
+        "parent_id": 29,
+        "is_system": 1,
+        "opening_balance": 0,
+        "is_active": 1,
+        "created_at": "2026-11-26 08:54:48"
+      },
+      {
+        "id": 32,
+        "code": "5230",
+        "name": "مصروف صيانة الشبكة",
+        "type": "EXPENSE",
+        "normal_side": "DEBIT",
+        "parent_id": 29,
+        "is_system": 1,
+        "opening_balance": 0,
+        "is_active": 1,
+        "created_at": "2026-11-26 08:54:48"
+      },
+      {
+        "id": 33,
+        "code": "5240",
+        "name": "مصروف أجور ورواتب",
+        "type": "EXPENSE",
+        "normal_side": "DEBIT",
+        "parent_id": 29,
+        "is_system": 1,
+        "opening_balance": 0,
+        "is_active": 1,
+        "created_at": "2026-11-26 08:54:48"
+      },
+      {
+        "id": 34,
+        "code": "5250",
+        "name": "مصروف اتصالات وإنترنت",
+        "type": "EXPENSE",
+        "normal_side": "DEBIT",
+        "parent_id": 29,
+        "is_system": 1,
+        "opening_balance": 0,
+        "is_active": 1,
+        "created_at": "2026-11-26 08:54:48"
+      },
+      {
+        "id": 35,
+        "code": "5260",
+        "name": "مصروف تشغيل",
+        "type": "EXPENSE",
+        "normal_side": "DEBIT",
+        "parent_id": 29,
+        "is_system": 1,
+        "opening_balance": 0,
+        "is_active": 1,
+        "created_at": "2026-11-26 08:54:48"
+      },
+      {
+        "id": 36,
+        "code": "5270",
+        "name": "مصروفات متنوعة",
+        "type": "EXPENSE",
+        "normal_side": "DEBIT",
+        "parent_id": 29,
+        "is_system": 1,
+        "opening_balance": 0,
+        "is_active": 1,
+        "created_at": "2026-11-26 08:54:48"
+      },
+      {
+        "id": 37,
+        "code": "5300",
+        "name": "مصروف إهلاك الأصول الثابتة",
+        "type": "EXPENSE",
+        "normal_side": "DEBIT",
+        "parent_id": 26,
+        "is_system": 1,
+        "opening_balance": 0,
+        "is_active": 1,
+        "created_at": "2026-11-26 08:54:48"
+      },
+      {
+        "id": 38,
+        "code": "5400",
+        "name": "تسويات فروقات الجرد",
+        "type": "EXPENSE",
+        "normal_side": "DEBIT",
+        "parent_id": 26,
+        "is_system": 1,
+        "opening_balance": 0,
+        "is_active": 1,
+        "created_at": "2026-11-26 08:54:48"
+      }
+    ],
+    "treasuries": [
+      {
+        "id": 1,
+        "name": "الصندوق الرئيسي",
+        "account_id": 4,
+        "is_main": 1,
+        "opening_balance": 0,
+        "current_balance": 50000,
+        "notes": "الصندوق النقدي الرئيسي للنظام",
+        "is_active": 1,
+        "created_at": "2026-11-26 08:54:48"
+      }
+    ],
+    "warehouses": [
+      {
+        "id": 1,
+        "name": "المستودع الرئيسي",
+        "location": "المقر الرئيسي",
+        "is_main": 1,
+        "is_active": 1,
+        "created_at": "2026-11-26 08:54:48"
+      }
+    ],
+    "customers": [
+      {
+        "id": 1,
+        "name": "عميل النسخ الاحتياطي",
+        "phone": "777999888",
+        "address": "",
+        "notes": "",
+        "credit_limit": 0,
+        "opening_balance": 0,
+        "is_archived": 0,
+        "created_at": "2026-11-26 08:54:48",
+        "updated_at": "2026-11-26 08:54:48"
+      },
+      {
+        "id": 2,
+        "name": "عميل مؤقت",
+        "phone": "",
+        "address": "",
+        "notes": "",
+        "credit_limit": 0,
+        "opening_balance": 0,
+        "is_archived": 0,
+        "created_at": "2026-11-26 08:54:48",
+        "updated_at": "2026-11-26 08:54:48"
+      }
+    ],
+    "suppliers": [],
+    "card_types": [],
+    "printed_card_types": [],
+    "printed_card_stocks": [],
+    "printed_card_movements": [],
+    "printed_card_stocktakes": [],
+    "capacity_state": [
+      {
+        "id": 1,
+        "available_gb": 0,
+        "avg_cost_per_gb": 0,
+        "total_value": 0,
+        "deficit_gb": 0,
+        "deficit_avg_cost": 0,
+        "updated_at": "2026-11-26 08:54:48"
+      }
+    ],
+    "capacity_movements": [],
+    "sales_invoices": [],
+    "sales_invoice_items": [],
+    "purchase_invoices": [],
+    "purchase_invoice_items": [],
+    "payments": [],
+    "payment_allocations": [],
+    "treasury_transfers": [],
+    "expense_categories": [
+      {
+        "id": 1,
+        "name": "كهرباء",
+        "account_id": 30,
+        "is_system": 1,
+        "is_active": 1
+      },
+      {
+        "id": 2,
+        "name": "إيجار",
+        "account_id": 31,
+        "is_system": 1,
+        "is_active": 1
+      },
+      {
+        "id": 3,
+        "name": "صيانة",
+        "account_id": 32,
+        "is_system": 1,
+        "is_active": 1
+      },
+      {
+        "id": 4,
+        "name": "أجور",
+        "account_id": 33,
+        "is_system": 1,
+        "is_active": 1
+      },
+      {
+        "id": 5,
+        "name": "اتصالات",
+        "account_id": 34,
+        "is_system": 1,
+        "is_active": 1
+      },
+      {
+        "id": 6,
+        "name": "تشغيل",
+        "account_id": 35,
+        "is_system": 1,
+        "is_active": 1
+      },
+      {
+        "id": 7,
+        "name": "مصروفات متنوعة",
+        "account_id": 36,
+        "is_system": 1,
+        "is_active": 1
+      }
+    ],
+    "expenses": [],
+    "returns": [],
+    "return_items": [],
+    "journal_entries": [
+      {
+        "id": 1,
+        "entry_no": "JE-00001",
+        "entry_date": "2026-11-01",
+        "entry_type": "OPENING",
+        "reference_type": "MANUAL_JOURNAL",
+        "reference_id": null,
+        "description": "إيداع رأس مال ابتدائي",
+        "total_debit": 50000,
+        "total_credit": 50000,
+        "status": "POSTED",
+        "reversed_entry_id": null,
+        "created_at": "2026-11-26 08:54:48"
+      }
+    ],
+    "journal_lines": [
+      {
+        "id": 1,
+        "entry_id": 1,
+        "account_id": 4,
+        "debit": 50000,
+        "credit": 0,
+        "memo": "",
+        "party_type": null,
+        "party_id": null
+      },
+      {
+        "id": 2,
+        "entry_id": 1,
+        "account_id": 18,
+        "debit": 0,
+        "credit": 50000,
+        "memo": "",
+        "party_type": null,
+        "party_id": null
+      }
+    ],
+    "fixed_assets": [],
+    "asset_depreciations": [],
+    "audit_logs": [
+      {
+        "id": 1,
+        "action_type": "CREATE",
+        "entity_type": "JOURNAL_ENTRY",
+        "entity_id": 1,
+        "reference_no": "",
+        "summary": "قيد يومية يدوي: إيداع رأس مال ابتدائي",
+        "reason": "",
+        "payload_json": "{}",
+        "created_at": "2026-11-26 08:54:48"
+      },
+      {
+        "id": 2,
+        "action_type": "CREATE",
+        "entity_type": "CUSTOMER",
+        "entity_id": 1,
+        "reference_no": "",
+        "summary": "إضافة عميل جديد: عميل النسخ الاحتياطي",
+        "reason": "",
+        "payload_json": "{\"name\":\"عميل النسخ الاحتياطي\",\"phone\":\"777999888\",\"creditLimit\":0,\"openingBalance\":0}",
+        "created_at": "2026-11-26 08:54:48"
+      },
+      {
+        "id": 3,
+        "action_type": "BACKUP",
+        "entity_type": "SYSTEM",
+        "entity_id": null,
+        "reference_no": "",
+        "summary": "تصدير نسخة احتياطية كاملة (JSON)",
+        "reason": "",
+        "payload_json": "{}",
+        "created_at": "2026-11-26 08:54:48"
+      },
+      {
+        "id": 4,
+        "action_type": "CREATE",
+        "entity_type": "CUSTOMER",
+        "entity_id": 2,
+        "reference_no": "",
+        "summary": "إضافة عميل جديد: عميل مؤقت",
+        "reason": "",
+        "payload_json": "{\"name\":\"عميل مؤقت\",\"phone\":\"\",\"creditLimit\":0,\"openingBalance\":0}",
+        "created_at": "2026-11-26 08:54:48"
+      }
+    ]
+  }
+}

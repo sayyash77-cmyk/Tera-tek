@@ -1,0 +1,67 @@
+name: Build Tera Pro Offline Android APK
+
+on:
+  push:
+    branches: [ main, master ]
+  workflow_dispatch:
+
+jobs:
+  build-apk:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Setup Java 21 (Temurin)
+        uses: actions/setup-java@v4
+        with:
+          distribution: 'temurin'
+          java-version: '21'
+
+      - name: Setup Android SDK
+        uses: android-actions/setup-android@v3
+
+      - name: Install dependencies
+        run: npm install
+
+      - name: Run automated unit & offline SQLite tests
+        run: npm test
+
+      - name: Build offline web bundle & copy SQLite WASM
+        run: |
+          cp node_modules/sql.js/dist/sql-wasm.wasm public/sql-wasm.wasm
+          npm run build
+
+      - name: Sync Capacitor Android project
+        run: |
+          if [ ! -d "android" ]; then npx cap add android; fi
+          npx cap sync android
+
+      - name: Build Debug APK (ready to install immediately on Android)
+        working-directory: android
+        run: |
+          chmod +x gradlew
+          ./gradlew assembleDebug
+
+      - name: Build Unsigned Release APK
+        working-directory: android
+        run: |
+          ./gradlew assembleRelease
+
+      - name: Upload Tera Pro Offline Debug APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: TeraPro-Offline-Debug-APK
+          path: android/app/build/outputs/apk/debug/app-debug.apk
+
+      - name: Upload Tera Pro Offline Release APK (Unsigned)
+        uses: actions/upload-artifact@v4
+        with:
+          name: TeraPro-Offline-Release-Unsigned-APK
+          path: android/app/build/outputs/apk/release/app-release-unsigned.apk
